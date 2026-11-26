@@ -1,0 +1,146 @@
+[
+ {
+  "slug": "beijing",
+  "query": "Beijing Forbidden City",
+  "file": "assets/cities/beijing.jpg",
+  "title": "File:Sunset of the Forbidden City 2006.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Sunset_of_the_Forbidden_City_2006.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "User:kallgan"
+ },
+ {
+  "slug": "shanghai",
+  "query": "Shanghai skyline Bund",
+  "file": "assets/cities/shanghai.jpg",
+  "title": "File:Pudong Shanghai November 2017 panorama.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017_panorama.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "King of Hearts"
+ },
+ {
+  "slug": "guangzhou",
+  "query": "Canton Tower Guangzhou",
+  "file": "assets/cities/guangzhou.jpg",
+  "title": "File:Canton Tower 20241027.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Canton_Tower_20241027.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Tim Wu"
+ },
+ {
+  "slug": "shenzhen",
+  "query": "Shenzhen skyline",
+  "file": "assets/cities/shenzhen.jpg",
+  "title": "File:Skyline in Shenzhen (20250327).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Skyline_in_Shenzhen_(20250327).jpg",
+  "license": "CC0",
+  "artist": "Fumikas Sagisavas"
+ },
+ {
+  "slug": "chengdu",
+  "query": "Chengdu skyline",
+  "file": "assets/cities/chengdu.jpg",
+  "title": "File:Chengdu skyline June 2017.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Chengdu_skyline_June_2017.jpg",
+  "license": "CC BY 2.0",
+  "artist": "George N"
+ },
+ {
+  "slug": "chongqing",
+  "query": "Chongqing skyline",
+  "file": "assets/cities/chongqing.jpg",
+  "title": "File:Chongqing Skyline At Night.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Chongqing_Skyline_At_Night.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Maple Doctor"
+ },
+ {
+  "slug": "hangzhou",
+  "query": "Hangzhou West Lake",
+  "file": "assets/cities/hangzhou.jpg",
+  "title": "File:20090524 Hangzhou West Lake 7531.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:20090524_Hangzhou_West_Lake_7531.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Jakub Hałun"
+ },
+ {
+  "slug": "suzhou",
+  "query": "Suzhou classical garden",
+  "file": "assets/cities/suzhou.jpg",
+  "title": "File:Classical Gardens of Suzhou pavilion, August 2016.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Classical_Gardens_of_Suzhou_pavilion,_August_2016.jpg",
+  "license": "CC0",
+  "artist": "Jason Zhang"
+ },
+ {
+  "slug": "nanjing",
+  "query": "Nanjing City Wall",
+  "file": "assets/cities/nanjing.jpg",
+  "title": "File:2024Apr - Nanjing City Wall (south section) - img 11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2024Apr_-_Nanjing_City_Wall_(south_section)_-_img_11.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Chainwit."
+ },
+ {
+  "slug": "xian",
+  "query": "Xi'an City Wall",
+  "file": "assets/cities/xian.jpg",
+  "title": "File:Xi'an city walls (89479).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Xi%27an_city_walls_(89479).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Ideophagous"
+ },
+ {
+  "slug": "changsha",
+  "query": "Changsha Orange Isle",
+  "file": "assets/cities/changsha.jpg",
+  "title": "File:Orange Isle 2021122626.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Orange_Isle_2021122626.jpg",
+  "license": "CC BY 3.0",
+  "artist": "Huangdan2060"
+ },
+ {
+  "slug": "tianjin",
+  "query": "Tianjin Hai River",
+  "file": "assets/cities/tianjin.jpg",
+  "title": "File:Tianjin Hai River 2.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Tianjin_Hai_River_2.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Zcm11"
+ },
+ {
+  "slug": "qingdao",
+  "query": "Qingdao skyline",
+  "file": "assets/cities/qingdao.jpg",
+  "title": "File:Qingdao - Drone view city with skyline (Unsplash).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Qingdao_-_Drone_view_city_with_skyline_(Unsplash).jpg",
+  "license": "CC0",
+  "artist": "CHO EUNSEONG being_es"
+ },
+ {
+  "slug": "xiamen",
+  "query": "Gulangyu Xiamen",
+  "file": "assets/cities/xiamen.jpg",
+  "title": "File:Gulangyu Island from Zhongshan Road, Xiamen.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gulangyu_Island_from_Zhongshan_Road,_Xiamen.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Slyronit"
+ },
+ {
+  "slug": "dali",
+  "query": "Dali Erhai Lake Yunnan",
+  "file": "assets/cities/dali.jpg",
+  "title": "File:20260223 Erhai Park in Dali, Yunnan NW 03.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:20260223_Erhai_Park_in_Dali,_Yunnan_NW_03.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Ngguls"
+ },
+ {
+  "slug": "dalian",
+  "query": "Dalian skyline",
+  "file": "assets/cities/dalian.jpg",
+  "title": "File:Dalian Skyline Enhanced.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dalian_Skyline_Enhanced.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Michael Saechang"
+ }
+]
